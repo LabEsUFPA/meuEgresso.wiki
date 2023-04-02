@@ -7,9 +7,8 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 - [Testes Automatizados](https://github.com/LabEsUFPA/meuEgresso/wiki/CI-CD-Testes-Backend)
 - [SonarCloud](https://github.com/LabEsUFPA/meuEgresso/wiki/SonarCloud)
 
-
-
 ## Documentos de Desenvolvimento
 
 - [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
-- [Nomeclatura Backend](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
+- [Nomeclatura](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
+- [Regras Vue](https://standardjs.com/rules.html)
