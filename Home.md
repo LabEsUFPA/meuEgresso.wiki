@@ -10,4 +10,4 @@ Explicar Link
 
 ## Documentos de Desenvolvimento
 
-links
+- [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
