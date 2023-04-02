@@ -4,7 +4,7 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 
 ## Github Actions
 
-Explicar Link
+- [SonarCloud](https://github.com/LabEsUFPA/meuEgresso/wiki/SonarCloud)
 
 
 
@@ -12,4 +12,3 @@ Explicar Link
 
 - [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
 - [Nomeclatura Backend](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
-- [SonarCloud](https://github.com/LabEsUFPA/meuEgresso/wiki/SonarCloud)
