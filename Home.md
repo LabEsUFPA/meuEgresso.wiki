@@ -12,3 +12,4 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 - [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
 - [Forma de Nomenclatura](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
 - [Convenções Vue](https://standardjs.com/rules.html)
+- [Documentação Java](https://github.com/LabEsUFPA/meuEgresso/wiki/Documenta%C3%A7%C3%A3o-Java)
