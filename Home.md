@@ -11,3 +11,4 @@ Explicar Link
 ## Documentos de Desenvolvimento
 
 - [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
+- [Nomeclatura Backend](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
