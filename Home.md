@@ -4,6 +4,7 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 
 ## Github Actions
 
+- [Testes Automatizados](https://github.com/LabEsUFPA/meuEgresso/wiki/CI-CD-Testes-Backend)
 - [SonarCloud](https://github.com/LabEsUFPA/meuEgresso/wiki/SonarCloud)
 
 
