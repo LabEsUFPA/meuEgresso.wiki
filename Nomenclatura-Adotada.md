@@ -9,11 +9,13 @@ Exemplo 1:
 
 > Arquivo pessoa deverá ser escrito como:
 > > Pessoa.java
+> > Pessoa.tsx
 
 Exemplo 2:
 
 > Arquivo pessoa jurídica deverá ser escrito como:
 > > PessoaJuridica.java
+> > PessoaJuridica.tsx
 
 # Nomenclatura de Funções
 
