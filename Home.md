@@ -10,5 +10,5 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 ## Documentos de Desenvolvimento
 
 - [Arquitetura](https://github.com/LabEsUFPA/meuEgresso/wiki/Arquitetura-de-Desenvolvimento)
-- [Nomeclatura](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
-- [Regras Vue](https://standardjs.com/rules.html)
+- [Forma de Nomenclatura](https://github.com/LabEsUFPA/meuEgresso/wiki/Nomenclatura-Adotada-do-Backend)
+- [Convenções Vue](https://standardjs.com/rules.html)
