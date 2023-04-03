@@ -1,4 +1,4 @@
-# Formação
+# Formatação
 
 Para a indentação deverá ser utilizado o `tab` de 4 posições.
 
