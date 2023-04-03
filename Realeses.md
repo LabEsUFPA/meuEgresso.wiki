@@ -1,4 +1,4 @@
-# Requisitos
+# Requisitos para liberação
 
 Para a liberação de releases, será utilizado como base os requisitos alocados para cada sprint definidos em reunião com a Gerência de Projetos. 
 
