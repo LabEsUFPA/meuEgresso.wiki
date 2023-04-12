@@ -48,28 +48,29 @@ Uma mensagem de commit do Git adequadamente formatada deve sempre ser capaz de c
 - **docs**: Apenas mudanças na documentação
 - **style**: marcação, espaços em branco, formatação, ponto e vírgula ausentes.
 - **refactor**: Uma mudança de código que não corrige um bug nem adiciona uma funcionalidade
-- **test**: ADição, remoção ou refatoração de testes
+- **test**: Adição, remoção ou refatoração de testes
 
 ## Escopo
 
-A scope may be provided to a commit’s type, to provide additional contextual information and is contained within parenthesis, e.g., feat(parser): add the ability to parse arrays.
+Um escopo pode ser fornecido para o tipo de commit para fornecer informações contextuais adicionais e é contido entre parênteses, por exemplo, feat(parser): adicionar a capacidade de analisar arrays.
+
 
 ## Mensagem
 
-The message contains a succinct description of the change:
+A mensagem contém uma descrição sucinta da mudança:
 
 Use the imperative, present tense: "change" not "changed" nor "changes"
 No dot (.) at the end.
 
-### Example:
+### Exemplo:
 
 > [feat] (products.builders): create sub-products build method
 > 
 
-## The 7 rules of an excellent commit message:
+## As 7 regras de uma mensagem excelente de commit:
 
-1. Use the message to explain what and why vs. how
-2. Limit the message to 50 characters
-3. Summary in the present tense. Not capitalized.
-4. Do not end the message with a period
-5. Use the imperative mood in the message
+1. Use a mensagem para explicar o quê e porquê vs. como
+2. Limite a mensagem a 50 caracteres
+3. Resuma no presente. Não use letras maiúsculas.
+4. Não termina a mensagem com um ponto.
+5. USe o modo imperativo na mensagem.
