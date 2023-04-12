@@ -2,58 +2,59 @@
 
 ### Model:
 
-> [type] / [objective_of_the_task]
+> [tipo] / [objetivo_da_tarefa]
 > 
 
-### Example:
+### Exemplo:
 
 > docs/create_branch_pattern
 > 
 
 # Pull Requests
 
-The title of the PR is almost like the commit message pattern:
+O título do PR é quase como o padrão de mensagem de commit:
 
-- **type** of the code modification
-- **scope** showing where the modification were done
-- **objective of the task** has to be objective and clear
 
-### Example:
+- **tipo** da modificação do código
+- **escopo** mostrando onde a modificação foi feita
+- **objetivo da tarefa** deve ser objetivo e claro
 
-> [type] (scope): [objective of the task]
+### Exemplo:
+
+> [tipo] (escopo): [objetivo da tarefa]
 > 
 
 > feat(services.controller): add new user creation endpoint
 > 
 
-### ⚠️ Always link the notion task on the PR description and vice versa!!⚠️
+### Sempre vincule a tarefa no Notion na descrição do PR e vice-versa
 
-# Commit messages
+# Mensagens de commit
 
-A properly formed Git commit message line should always be able to complete the following sentence:
+Uma mensagem de commit do Git adequadamente formatada deve sempre ser capaz de completar a seguinte frase:
 
-### Example:
+### Exemplo:
 
-> [type] (scope): [message]
+> [tipo] (escopo): [mensagem]
 > 
 
-## Types
+## Tipos
 
-- **fix**: a commit of the type fix patches a bug in your codebase.
-- **feat**: a commit of the type feat introduces a new feature to the codebase.
-- **BREAKING CHANGE**: a commit with a footer BREAKING CHANGE: or appends a "!" after the type/scope, introduces a breaking API change (correlating with MAJOR in Semantic Versioning). A BREAKING CHANGE can be part of commits of any type.
-- **chore**: Build process or auxiliary tool changes
-- **ci**: CI-related changes
-- **docs**: Documentation only changes
-- **style**: Markup, white space, formatting, missing semicolons
-- **refactor**: A code change that neither fixes a bug nor adds a feature
-- **test**: Adding, removing, or refactoring tests
+- **fix**: um commit do tipo fix corrige um bug em sua base de código.
+- **feat**: um commit do tipo feat introduz uma nova funcionalidade na base de código.
+- **BREAKING CHANGE**: um commit com um rodapé BREAKING CHANGE: ou anexa um "!" após o tipo/escopo, introduz uma mudança de API quebrada (correlacionando com MAJOR no Versionamento Semântico). Uma mudança quebrada pode ser parte de commits de qualquer tipo.
+- **chore**: chore: mudanças no processo de construção ou ferramentas auxiliares
+- **ci**: mudanças relacionadas ao CI
+- **docs**: Apenas mudanças na documentação
+- **style**: marcação, espaços em branco, formatação, ponto e vírgula ausentes.
+- **refactor**: Uma mudança de código que não corrige um bug nem adiciona uma funcionalidade
+- **test**: ADição, remoção ou refatoração de testes
 
-## Scope
+## Escopo
 
 A scope may be provided to a commit’s type, to provide additional contextual information and is contained within parenthesis, e.g., feat(parser): add the ability to parse arrays.
 
-## Message
+## Mensagem
 
 The message contains a succinct description of the change:
 
