@@ -60,7 +60,7 @@ Um escopo pode ser fornecido para o tipo de commit para fornecer informações c
 A mensagem contém uma descrição sucinta da mudança:
 
 Use the imperative, present tense: "change" not "changed" nor "changes"
-No dot (.) at the end.
+Não use ponto ( . ) no final.
 
 ### Exemplo:
 
