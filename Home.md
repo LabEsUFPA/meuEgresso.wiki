@@ -16,3 +16,4 @@ Este wiki destina-se aos desenvolvedores que trabalham nas partes internas do si
 - [Convenções Java](https://github.com/LabEsUFPA/meuEgresso/wiki/Conven%C3%A7%C3%B5es-Java)
 - [Documentação Java](https://github.com/LabEsUFPA/meuEgresso/wiki/Documenta%C3%A7%C3%A3o-Java)
 - [Critérios para Releases](https://github.com/LabEsUFPA/meuEgresso/wiki/Realeses)
+- [Git Patterns](https://www.notion.so/filipe-sales/Git-Patterns-0b033baafedd4df2bc27092ceab3ab5d?pvs=4)
