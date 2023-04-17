@@ -1,3 +1,10 @@
-Padrão do Front-end
+## Front-end do Sistema
 
-Protótipo
+Nesta página estará disponível a documentação do front-end do projeto.
+
+# Padrão do Front-end
+- [Documentação do Padrão (versão 1)](https://drive.google.com/file/d/1mBhrEJB0HSuI2PBxgLOai843DhgHqlOu/view?usp=sharing)
+
+# Protótipo
+- [Protótipo de alta fidelidade (Sprint 1)](https://www.figma.com/file/aIWpRkr1d6keR0i4Rxd56r/Sistema-de-Egressos?node-id=0%3A1&t=X0TgBFnV2VlmXsbh-1)
+- [Execução do protótipo (Sprint 1)](https://www.figma.com/proto/aIWpRkr1d6keR0i4Rxd56r/Sistema-de-Egressos?node-id=400-1487&scaling=scale-down&page-id=10%3A3&starting-point-node-id=400%3A1487&show-proto-sidebar=1)
