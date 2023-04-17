@@ -1,5 +1,3 @@
-# Front-end do Sistema
-
 Nesta página estará disponível a documentação do front-end do projeto.
 
 ## Padrão do Front-end
