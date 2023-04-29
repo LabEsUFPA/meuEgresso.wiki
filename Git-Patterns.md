@@ -21,11 +21,7 @@ O título do PR é quase como o padrão de mensagem de commit:
 
 ### Exemplo:
 
-> [tipo] (escopo): [objetivo da tarefa]
-> 
-
-> feat(services.controller): add new user creation endpoint
-> 
+> [tipo]: objetivo da tarefa
 
 ### Sempre vincule a tarefa no Notion na descrição do PR e vice-versa
 
@@ -36,7 +32,9 @@ Uma mensagem de commit do Git adequadamente formatada deve sempre ser capaz de c
 ### Exemplo:
 
 > [tipo] (escopo): [mensagem]
-> 
+> tipo (escopo): objetivo da tarefa
+
+> tipo: objetivo da tarefa
 
 ## Tipos
 
@@ -53,19 +51,6 @@ Uma mensagem de commit do Git adequadamente formatada deve sempre ser capaz de c
 ## Escopo
 
 Um escopo pode ser fornecido para o tipo de commit para fornecer informações contextuais adicionais e é contido entre parênteses, por exemplo, feat(parser): adicionar a capacidade de analisar arrays.
-
-
-## Mensagem
-
-A mensagem contém uma descrição sucinta da mudança:
-
-Use the imperative, present tense: "change" not "changed" nor "changes"
-Não use ponto ( . ) no final.
-
-### Exemplo:
-
-> [feat] (products.builders): create sub-products build method
-> 
 
 ## As 7 regras de uma mensagem excelente de commit:
 
