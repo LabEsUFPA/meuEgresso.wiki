@@ -24,3 +24,6 @@ Abaixo encontram-se os links da prototipagem pelo Figma.
 ### Sprint 5
 - [Protótipo de alta fidelidade](https://www.figma.com/file/aIWpRkr1d6keR0i4Rxd56r/Sistema-de-Egressos?type=design&node-id=10-3&t=a5w2fp2AsYnOQZ03-0)
 - [Execução do protótipo](https://www.figma.com/proto/aIWpRkr1d6keR0i4Rxd56r/Sistema-de-Egressos?type=design&node-id=1551-3660&scaling=scale-down&page-id=10%3A3&starting-point-node-id=1551%3A3660&show-proto-sidebar=1)
+
+### Sprint 5
+ - Não houve novos protótipos criados. Sprint reservada para finalizar, corrigir e melhorar requisitos.
