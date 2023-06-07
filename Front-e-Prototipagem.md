@@ -3,7 +3,7 @@ Nesta página estará disponível a documentação do front-end do projeto.
 ## Padrão do Front-end
 - [Documentação do Padrão (versão 1)](https://drive.google.com/file/d/1mBhrEJB0HSuI2PBxgLOai843DhgHqlOu/view?usp=sharing)
 
-## Protótipo
+## Protótipos
 Abaixo encontram-se os links da prototipagem pelo Figma.
 
 ### Sprint 1
