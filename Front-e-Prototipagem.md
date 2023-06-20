@@ -27,3 +27,6 @@ Abaixo encontram-se os links da prototipagem pelo Figma.
 
 ### Sprint 6
  - Não houve novos protótipos criados. Sprint reservada para finalizar, corrigir e melhorar requisitos.
+
+### Sprint 7
+ - Não houve novos protótipos criados. Sprint reservada para corrigir e melhorar requisitos.
